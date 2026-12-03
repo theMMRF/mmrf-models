@@ -187,7 +187,7 @@ class DescriptionsSynchronizer(common.Synchronizer):
             models.PathologyDetail: ("cases.diagnoses.pathology_details",),
             models.Platform: ("files.platform",),
             # models.Portion: ("annotations.portion", "cases.samples.portions"),
-            models.Portion: ("cases.samples.portions"),
+            models.Portion: ("cases.samples.portions",),
             models.Program: (
                 # "annotations.project.program",
                 "cases.project.program",
@@ -196,7 +196,7 @@ class DescriptionsSynchronizer(common.Synchronizer):
             # models.Project: ("annotations.project", "cases.project", "projects.project"),
             models.Project: ("cases.project", "projects.project"),
             # models.Sample: ("annotations.sample", "cases.samples"),
-            models.Sample: ("cases.samples"),
+            models.Sample: ("cases.samples",),
             models.Slide: (
                 # "annotations.slide",
                 "cases.samples.slides",

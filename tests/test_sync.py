@@ -91,6 +91,8 @@ def test__normalizer_sync__exclude_properties() -> None:
         ("cases.diagnoses.morphology", "The third edition"),
         ("cases.follow_ups.molecular_tests.intron", "Intron number"),
         ("cases.project.code", "Project code"),
+        ("cases.samples.disease_stage", "plasma cell disease stage"),
+        ("cases.samples.portions.portion_number", "sequential number"),
         ("files.center.code", "Numeric code for the center"),
         ("files.file.md5sum", "The 128-bit hash"),
         ("projects.project.state", "The possible states"),
@@ -104,3 +106,12 @@ def test__descriptions_sync__spot_check(field: str, substring: str):
     assert "_meta" in mapping
     assert field in mapping["_meta"]["descriptions"]
     assert substring in mapping["_meta"]["descriptions"][field]
+
+
+def test__descriptions_sync__paths_are_not_split_into_characters():
+    synchronizer = graph.DescriptionsSynchronizer()
+
+    mapping, _ = synchronizer.sync({"properties": {}}, {})
+
+    bad = [k for k in mapping["_meta"]["descriptions"] if len(k.partition(".")[0]) <= 1]
+    assert not bad, bad[:5]

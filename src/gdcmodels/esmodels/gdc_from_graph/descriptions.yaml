@@ -1,237 +1,3 @@
-..batch_id: GDC submission batch indicator. It is unique within the context of a project.
-..biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-..biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-..catalog_reference: HCMI catalog reference number for cancer model.
-..collection_event: The event triggering collection of the sample
-..composition: Text term that represents the cellular composition of the sample.
-..created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-..creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-..current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-..days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-..days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-..diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-..disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-..distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-..distributor_reference: Distributor reference number for cancer model.
-..freezing_method: Text term that represents the method used for freezing the sample.
-..growth_rate: Rate at which the model grows, measured as hours to time to split.
-..initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-..intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-..is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-..longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-..method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-..oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-..original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-..passage_count: Number of passages (splits) between the original tissue and this
-  model.
-..pathology_report_uuid: UUID of the related pathology report.
-..portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-..preservation_method: Text term that represents the method used to preserve the sample.
-..project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-..sample_ordinal: A number describing the samples place in an ordered sequence.
-..sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-..sample_type_id: The accompanying sample type id for the sample type.
-..shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-..specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-..state: The current state of the object.
-..submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-..time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-..time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-..tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-..tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-..tumor_code: Diagnostic tumor code of the tissue sample source.
-..tumor_code_id: BCR-defined id code for the tumor sample.
-..tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-..updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-..weight: Numeric value that represents the sample portion weight, measured in milligrams.
-a.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-a.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-a.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-a.catalog_reference: HCMI catalog reference number for cancer model.
-a.collection_event: The event triggering collection of the sample
-a.composition: Text term that represents the cellular composition of the sample.
-a.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-a.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-a.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-a.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-a.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-a.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-a.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-a.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-a.distributor_reference: Distributor reference number for cancer model.
-a.freezing_method: Text term that represents the method used for freezing the sample.
-a.growth_rate: Rate at which the model grows, measured as hours to time to split.
-a.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-a.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-a.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-a.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-a.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-a.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-a.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-a.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-a.pathology_report_uuid: UUID of the related pathology report.
-a.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-a.preservation_method: Text term that represents the method used to preserve the sample.
-a.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-a.sample_ordinal: A number describing the samples place in an ordered sequence.
-a.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-a.sample_type_id: The accompanying sample type id for the sample type.
-a.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-a.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-a.state: The current state of the object.
-a.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-a.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-a.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-a.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-a.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-a.tumor_code: Diagnostic tumor code of the tissue sample source.
-a.tumor_code_id: BCR-defined id code for the tumor sample.
-a.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-a.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-a.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-c.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-c.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-c.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-c.catalog_reference: HCMI catalog reference number for cancer model.
-c.collection_event: The event triggering collection of the sample
-c.composition: Text term that represents the cellular composition of the sample.
-c.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-c.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-c.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-c.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-c.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-c.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-c.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-c.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-c.distributor_reference: Distributor reference number for cancer model.
-c.freezing_method: Text term that represents the method used for freezing the sample.
-c.growth_rate: Rate at which the model grows, measured as hours to time to split.
-c.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-c.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-c.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-c.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-c.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-c.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-c.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-c.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-c.pathology_report_uuid: UUID of the related pathology report.
-c.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-c.preservation_method: Text term that represents the method used to preserve the sample.
-c.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-c.sample_ordinal: A number describing the samples place in an ordered sequence.
-c.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-c.sample_type_id: The accompanying sample type id for the sample type.
-c.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-c.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-c.state: The current state of the object.
-c.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-c.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-c.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-c.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-c.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-c.tumor_code: Diagnostic tumor code of the tissue sample source.
-c.tumor_code_id: BCR-defined id code for the tumor sample.
-c.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-c.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-c.weight: Numeric value that represents the sample portion weight, measured in milligrams.
 cases.case.batch_id: GDC submission batch indicator. It is unique within the context
   of a project.
 cases.case.consent_type: The text term used to describe the type of consent obtain
@@ -1955,6 +1721,57 @@ cases.samples.analytes.updated_datetime: A combination of date and time of day i
   the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 cases.samples.analytes.well_number: Numeric value that represents the well location
   within a plate for the analyte or aliquot from the sample.
+cases.samples.batch_id: GDC submission batch indicator. It is unique within the context
+  of a project.
+cases.samples.biospecimen_anatomic_site: Text term that represents the name of the
+  organ or tissue site of the submitted sample.
+cases.samples.biospecimen_laterality: For tumors in paired organs, designates the
+  side on which the specimen was obtained.
+cases.samples.catalog_reference: HCMI catalog reference number for cancer model.
+cases.samples.collection_event: The event triggering collection of the sample
+cases.samples.composition: Text term that represents the cellular composition of the
+  sample.
+cases.samples.created_datetime: A combination of date and time of day in the form
+  [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.current_weight: Numeric value that represents the current weight of
+  the sample, measured in milligrams.
+cases.samples.days_to_collection: The number of days from the index date to the date
+  a sample was received by the Biospecimen Core Resource (BCR) or other center for
+  processing.
+cases.samples.days_to_sample_procurement: The number of days from the index date to
+  the date a patient underwent a procedure (e.g. surgical resection) to yield or remove
+  from the patient a sample that was eventually used for research.
+cases.samples.diagnosis_pathologically_confirmed: The histologic description of tissue
+  or cells confirmed by a pathology review of frozen or formalin fixed slide(s) completed
+  after the diagnostic pathology review of the tumor sample used to extract analyte(s).
+cases.samples.disease_stage: The patient's plasma cell disease stage when the sample
+  was collected, normalized across studies so that samples can be compared and filtered.
+  Healthy means a donor with no known plasma cell disorder.
+cases.samples.distance_normal_to_tumor: Text term to signify the distance between
+  the tumor tissue and the normal control tissue that was procured for matching normal
+  DNA.
+cases.samples.distributor_reference: Distributor reference number for cancer model.
+cases.samples.freezing_method: Text term that represents the method used for freezing
+  the sample.
+cases.samples.growth_rate: Rate at which the model grows, measured as hours to time
+  to split.
+cases.samples.initial_weight: Numeric value that represents the initial weight of
+  the sample, measured in milligrams.
+cases.samples.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
+cases.samples.is_ffpe: Indicator to signify whether or not the tissue sample was fixed
+  in formalin and embedded in paraffin (FFPE).
+cases.samples.longest_dimension: Numeric value that represents the longest dimension
+  of the sample, measured in millimeters.
+cases.samples.method_of_sample_procurement: The method used to procure the sample
+  used to extract analyte(s).
+cases.samples.oct_embedded: Indicator of whether or not the sample was embedded in
+  Optimal Cutting Temperature (OCT) compound.
+cases.samples.original_sample_id: The sample identifier exactly as the contributing
+  study recorded it, before it was given this data commons' submitter ID. Use it to
+  trace a sample back to the study's own records.
+cases.samples.passage_count: Number of passages (splits) between the original tissue
+  and this model.
+cases.samples.pathology_report_uuid: UUID of the related pathology report.
 cases.samples.portions.analytes.a260_a280_ratio: Numeric value that represents the
   sample ratio of nucleic acid absorbance at 260 nm and 280 nm, used to determine
   a measure of DNA purity.
@@ -2074,6 +1891,8 @@ cases.samples.portions.analytes.updated_datetime: A combination of date and time
   day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 cases.samples.portions.analytes.well_number: Numeric value that represents the well
   location within a plate for the analyte or aliquot from the sample.
+cases.samples.portions.batch_id: GDC submission batch indicator. It is unique within
+  the context of a project.
 cases.samples.portions.center.batch_id: GDC submission batch indicator. It is unique
   within the context of a project.
 cases.samples.portions.center.center_type: Type classification of the center (e.g.
@@ -2093,6 +1912,16 @@ cases.samples.portions.center.submitter_id: A project-specific identifier for a 
   be used in place of the uuid for identifying or recalling a node.
 cases.samples.portions.center.updated_datetime: A combination of date and time of
   day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.portions.created_datetime: A combination of date and time of day in
+  the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.portions.creation_datetime: The datetime of portion creation encoded
+  as seconds from epoch.
+cases.samples.portions.is_ffpe: Indicator to signify whether or not the tissue sample
+  was fixed in formalin and embedded in paraffin (FFPE).
+cases.samples.portions.portion_number: Numeric value that represents the sequential
+  number assigned to a portion of the sample.
+cases.samples.portions.project_id: Unique ID for any specific defined piece of work
+  that is undertaken or attempted to meet a single requirement.
 cases.samples.portions.slides.batch_id: GDC submission batch indicator. It is unique
   within the context of a project.
 cases.samples.portions.slides.bone_marrow_malignant_cells: The text term used to indicate
@@ -2156,6 +1985,25 @@ cases.samples.portions.slides.tissue_microarray_coordinates: The alphanumeric te
   slide.
 cases.samples.portions.slides.updated_datetime: A combination of date and time of
   day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.portions.state: The current state of the object.
+cases.samples.portions.submitter_id: A project-specific identifier for a node. This
+  property is the calling card/nickname/alias for a unit of submission. It can be
+  used in place of the uuid for identifying or recalling a node.
+cases.samples.portions.updated_datetime: A combination of date and time of day in
+  the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.portions.weight: Numeric value that represents the sample portion weight,
+  measured in milligrams.
+cases.samples.preservation_method: Text term that represents the method used to preserve
+  the sample.
+cases.samples.project_id: Unique ID for any specific defined piece of work that is
+  undertaken or attempted to meet a single requirement.
+cases.samples.sample_ordinal: A number describing the samples place in an ordered
+  sequence.
+cases.samples.sample_type: Text term to describe the source of a biospecimen used
+  for a laboratory test.
+cases.samples.sample_type_id: The accompanying sample type id for the sample type.
+cases.samples.shortest_dimension: Numeric value that represents the shortest dimension
+  of the sample, measured in millimeters.
 cases.samples.slides.batch_id: GDC submission batch indicator. It is unique within
   the context of a project.
 cases.samples.slides.bone_marrow_malignant_cells: The text term used to indicate whether
@@ -2216,6 +2064,29 @@ cases.samples.slides.tissue_microarray_coordinates: The alphanumeric term used t
   describe the coordinates of a specific tissue located on a tissue microarray slide.
 cases.samples.slides.updated_datetime: A combination of date and time of day in the
   form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
+cases.samples.specimen_type: The type of a material sample taken from a biological
+  entity for testing, diagnostic, propagation, treatment or research purposes. This
+  includes particular types of cellular molecules, cells, tissues, organs, body fluids,
+  embryos, and body excretory substances.
+cases.samples.state: The current state of the object.
+cases.samples.submitter_id: A project-specific identifier for a node. This property
+  is the calling card/nickname/alias for a unit of submission. It can be used in place
+  of the uuid for identifying or recalling a node.
+cases.samples.time_between_clamping_and_freezing: Numeric representation of the elapsed
+  time between the surgical clamping of blood supply and freezing of the sample, measured
+  in minutes.
+cases.samples.time_between_excision_and_freezing: Numeric representation of the elapsed
+  time between the excision and freezing of the sample, measured in minutes.
+cases.samples.tissue_collection_type: The text term used to describe the type of collection
+  used to obtain tissue.
+cases.samples.tissue_type: Text term that represents a description of the kind of
+  tissue collected with respect to disease status or proximity to tumor tissue.
+cases.samples.tumor_code: Diagnostic tumor code of the tissue sample source.
+cases.samples.tumor_code_id: BCR-defined id code for the tumor sample.
+cases.samples.tumor_descriptor: Text that describes the kind of disease present in
+  the tumor specimen as related to a specific timepoint.
+cases.samples.updated_datetime: A combination of date and time of day in the form
+  [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 cases.tissue_source_site.batch_id: GDC submission batch indicator. It is unique within
   the context of a project.
 cases.tissue_source_site.bcr_id: TCGA-provided BCR id.
@@ -2232,84 +2103,6 @@ cases.tissue_source_site.submitter_id: A project-specific identifier for a node.
   used in place of the uuid for identifying or recalling a node.
 cases.tissue_source_site.updated_datetime: A combination of date and time of day in
   the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-e.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-e.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-e.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-e.catalog_reference: HCMI catalog reference number for cancer model.
-e.collection_event: The event triggering collection of the sample
-e.composition: Text term that represents the cellular composition of the sample.
-e.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-e.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-e.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-e.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-e.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-e.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-e.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-e.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-e.distributor_reference: Distributor reference number for cancer model.
-e.freezing_method: Text term that represents the method used for freezing the sample.
-e.growth_rate: Rate at which the model grows, measured as hours to time to split.
-e.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-e.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-e.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-e.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-e.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-e.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-e.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-e.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-e.pathology_report_uuid: UUID of the related pathology report.
-e.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-e.preservation_method: Text term that represents the method used to preserve the sample.
-e.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-e.sample_ordinal: A number describing the samples place in an ordered sequence.
-e.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-e.sample_type_id: The accompanying sample type id for the sample type.
-e.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-e.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-e.state: The current state of the object.
-e.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-e.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-e.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-e.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-e.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-e.tumor_code: Diagnostic tumor code of the tissue sample source.
-e.tumor_code_id: BCR-defined id code for the tumor sample.
-e.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-e.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-e.weight: Numeric value that represents the sample portion weight, measured in milligrams.
 files.archive.batch_id: GDC submission batch indicator. It is unique within the context
   of a project.
 files.archive.created_datetime: A combination of date and time of day in the form
@@ -2513,285 +2306,6 @@ files.tags.submitter_id: A project-specific identifier for a node. This property
   the calling card/nickname/alias for a unit of submission. It can be used in place
   of the uuid for identifying or recalling a node.
 files.tags.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-i.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-i.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-i.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-i.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-i.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-i.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-i.state: The current state of the object.
-i.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-i.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-i.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-l.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-l.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-l.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-l.catalog_reference: HCMI catalog reference number for cancer model.
-l.collection_event: The event triggering collection of the sample
-l.composition: Text term that represents the cellular composition of the sample.
-l.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-l.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-l.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-l.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-l.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-l.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-l.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-l.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-l.distributor_reference: Distributor reference number for cancer model.
-l.freezing_method: Text term that represents the method used for freezing the sample.
-l.growth_rate: Rate at which the model grows, measured as hours to time to split.
-l.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-l.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-l.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-l.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-l.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-l.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-l.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-l.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-l.pathology_report_uuid: UUID of the related pathology report.
-l.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-l.preservation_method: Text term that represents the method used to preserve the sample.
-l.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-l.sample_ordinal: A number describing the samples place in an ordered sequence.
-l.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-l.sample_type_id: The accompanying sample type id for the sample type.
-l.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-l.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-l.state: The current state of the object.
-l.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-l.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-l.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-l.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-l.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-l.tumor_code: Diagnostic tumor code of the tissue sample source.
-l.tumor_code_id: BCR-defined id code for the tumor sample.
-l.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-l.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-l.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-m.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-m.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-m.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-m.catalog_reference: HCMI catalog reference number for cancer model.
-m.collection_event: The event triggering collection of the sample
-m.composition: Text term that represents the cellular composition of the sample.
-m.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-m.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-m.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-m.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-m.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-m.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-m.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-m.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-m.distributor_reference: Distributor reference number for cancer model.
-m.freezing_method: Text term that represents the method used for freezing the sample.
-m.growth_rate: Rate at which the model grows, measured as hours to time to split.
-m.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-m.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-m.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-m.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-m.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-m.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-m.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-m.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-m.pathology_report_uuid: UUID of the related pathology report.
-m.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-m.preservation_method: Text term that represents the method used to preserve the sample.
-m.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-m.sample_ordinal: A number describing the samples place in an ordered sequence.
-m.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-m.sample_type_id: The accompanying sample type id for the sample type.
-m.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-m.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-m.state: The current state of the object.
-m.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-m.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-m.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-m.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-m.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-m.tumor_code: Diagnostic tumor code of the tissue sample source.
-m.tumor_code_id: BCR-defined id code for the tumor sample.
-m.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-m.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-m.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-n.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-n.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-n.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-n.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-n.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-n.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-n.state: The current state of the object.
-n.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-n.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-n.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-o.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-o.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-o.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-o.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-o.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-o.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-o.state: The current state of the object.
-o.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-o.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-o.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-p.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-p.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-p.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-p.catalog_reference: HCMI catalog reference number for cancer model.
-p.collection_event: The event triggering collection of the sample
-p.composition: Text term that represents the cellular composition of the sample.
-p.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-p.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-p.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-p.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-p.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-p.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-p.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-p.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-p.distributor_reference: Distributor reference number for cancer model.
-p.freezing_method: Text term that represents the method used for freezing the sample.
-p.growth_rate: Rate at which the model grows, measured as hours to time to split.
-p.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-p.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-p.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-p.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-p.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-p.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-p.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-p.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-p.pathology_report_uuid: UUID of the related pathology report.
-p.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-p.preservation_method: Text term that represents the method used to preserve the sample.
-p.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-p.sample_ordinal: A number describing the samples place in an ordered sequence.
-p.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-p.sample_type_id: The accompanying sample type id for the sample type.
-p.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-p.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-p.state: The current state of the object.
-p.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-p.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-p.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-p.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-p.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-p.tumor_code: Diagnostic tumor code of the tissue sample source.
-p.tumor_code_id: BCR-defined id code for the tumor sample.
-p.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-p.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-p.weight: Numeric value that represents the sample portion weight, measured in milligrams.
 projects.program.dbgap_accession_number: The dbgap accession number provided for the
   program.
 projects.program.name: Full name/title of the program.
@@ -2818,111 +2332,3 @@ projects.project.request_submission: Indicates that the user has requested submi
 projects.project.state: The possible states a project can be in.  All but `open` are
   equivalent to some type of locked state.
 projects.project.submission_enabled: Indicates if submission to a project is allowed.
-r.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-r.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-r.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-r.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-r.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-r.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-r.state: The current state of the object.
-r.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-r.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-r.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-s.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-s.biospecimen_anatomic_site: Text term that represents the name of the organ or tissue
-  site of the submitted sample.
-s.biospecimen_laterality: For tumors in paired organs, designates the side on which
-  the specimen was obtained.
-s.catalog_reference: HCMI catalog reference number for cancer model.
-s.collection_event: The event triggering collection of the sample
-s.composition: Text term that represents the cellular composition of the sample.
-s.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-s.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-s.current_weight: Numeric value that represents the current weight of the sample,
-  measured in milligrams.
-s.days_to_collection: The number of days from the index date to the date a sample
-  was received by the Biospecimen Core Resource (BCR) or other center for processing.
-s.days_to_sample_procurement: The number of days from the index date to the date a
-  patient underwent a procedure (e.g. surgical resection) to yield or remove from
-  the patient a sample that was eventually used for research.
-s.diagnosis_pathologically_confirmed: The histologic description of tissue or cells
-  confirmed by a pathology review of frozen or formalin fixed slide(s) completed after
-  the diagnostic pathology review of the tumor sample used to extract analyte(s).
-s.disease_stage: The patient's plasma cell disease stage when the sample was collected,
-  normalized across studies so that samples can be compared and filtered. Healthy
-  means a donor with no known plasma cell disorder.
-s.distance_normal_to_tumor: Text term to signify the distance between the tumor tissue
-  and the normal control tissue that was procured for matching normal DNA.
-s.distributor_reference: Distributor reference number for cancer model.
-s.freezing_method: Text term that represents the method used for freezing the sample.
-s.growth_rate: Rate at which the model grows, measured as hours to time to split.
-s.initial_weight: Numeric value that represents the initial weight of the sample,
-  measured in milligrams.
-s.intermediate_dimension: Intermediate dimension of the sample, in millimeters.
-s.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-s.longest_dimension: Numeric value that represents the longest dimension of the sample,
-  measured in millimeters.
-s.method_of_sample_procurement: The method used to procure the sample used to extract
-  analyte(s).
-s.oct_embedded: Indicator of whether or not the sample was embedded in Optimal Cutting
-  Temperature (OCT) compound.
-s.original_sample_id: The sample identifier exactly as the contributing study recorded
-  it, before it was given this data commons' submitter ID. Use it to trace a sample
-  back to the study's own records.
-s.passage_count: Number of passages (splits) between the original tissue and this
-  model.
-s.pathology_report_uuid: UUID of the related pathology report.
-s.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-s.preservation_method: Text term that represents the method used to preserve the sample.
-s.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-s.sample_ordinal: A number describing the samples place in an ordered sequence.
-s.sample_type: Text term to describe the source of a biospecimen used for a laboratory
-  test.
-s.sample_type_id: The accompanying sample type id for the sample type.
-s.shortest_dimension: Numeric value that represents the shortest dimension of the
-  sample, measured in millimeters.
-s.specimen_type: The type of a material sample taken from a biological entity for
-  testing, diagnostic, propagation, treatment or research purposes. This includes
-  particular types of cellular molecules, cells, tissues, organs, body fluids, embryos,
-  and body excretory substances.
-s.state: The current state of the object.
-s.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-s.time_between_clamping_and_freezing: Numeric representation of the elapsed time between
-  the surgical clamping of blood supply and freezing of the sample, measured in minutes.
-s.time_between_excision_and_freezing: Numeric representation of the elapsed time between
-  the excision and freezing of the sample, measured in minutes.
-s.tissue_collection_type: The text term used to describe the type of collection used
-  to obtain tissue.
-s.tissue_type: Text term that represents a description of the kind of tissue collected
-  with respect to disease status or proximity to tumor tissue.
-s.tumor_code: Diagnostic tumor code of the tissue sample source.
-s.tumor_code_id: BCR-defined id code for the tumor sample.
-s.tumor_descriptor: Text that describes the kind of disease present in the tumor specimen
-  as related to a specific timepoint.
-s.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-s.weight: Numeric value that represents the sample portion weight, measured in milligrams.
-t.batch_id: GDC submission batch indicator. It is unique within the context of a project.
-t.created_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-t.creation_datetime: The datetime of portion creation encoded as seconds from epoch.
-t.is_ffpe: Indicator to signify whether or not the tissue sample was fixed in formalin
-  and embedded in paraffin (FFPE).
-t.portion_number: Numeric value that represents the sequential number assigned to
-  a portion of the sample.
-t.project_id: Unique ID for any specific defined piece of work that is undertaken
-  or attempted to meet a single requirement.
-t.state: The current state of the object.
-t.submitter_id: A project-specific identifier for a node. This property is the calling
-  card/nickname/alias for a unit of submission. It can be used in place of the uuid
-  for identifying or recalling a node.
-t.updated_datetime: A combination of date and time of day in the form [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
-t.weight: Numeric value that represents the sample portion weight, measured in milligrams.
