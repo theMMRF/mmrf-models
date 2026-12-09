@@ -62,6 +62,8 @@ properties:
   analyte_ids:
     normalizer: clinical_normalizer
     type: keyword
+  auth_resource_path:
+    type: keyword
   available_variation_data:
     normalizer: clinical_normalizer
     type: keyword

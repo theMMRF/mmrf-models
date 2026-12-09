@@ -468,6 +468,8 @@ properties:
         normalizer: clinical_normalizer
         type: keyword
     type: nested
+  auth_resource_path:
+    type: keyword
   average_base_quality:
     type: double
   average_insert_size:
