@@ -6,6 +6,8 @@ _source:
     - __comment__
 dynamic: strict
 properties:
+  auth_resource_path:
+    type: keyword
   chromosome:
     normalizer: clinical_normalizer
     type: keyword
