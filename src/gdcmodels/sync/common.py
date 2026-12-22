@@ -122,6 +122,7 @@ class DefaultNormalizerSynchronizer(Synchronizer):
 
     DEFAULT_EXCLUDED_PROPERTIES = frozenset(
         (
+            "auth_resource_path",
             "biotype",
             "case_submitter_id",
             "code",

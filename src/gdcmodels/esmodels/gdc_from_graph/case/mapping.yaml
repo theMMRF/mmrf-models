@@ -60,6 +60,8 @@ properties:
   analyte_ids:
     normalizer: clinical_normalizer
     type: keyword
+  auth_resource_path:
+    type: keyword
   bone_assessments:
     properties:
       bone_assessment_id:

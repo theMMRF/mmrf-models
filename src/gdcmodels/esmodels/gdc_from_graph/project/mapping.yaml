@@ -5,6 +5,8 @@ _source:
   - __comment__
 dynamic: strict
 properties:
+  auth_resource_path:
+    type: keyword
   availability_type:
     normalizer: clinical_normalizer
     type: keyword

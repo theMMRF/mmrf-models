@@ -12,6 +12,8 @@ _source:
     - case.*_*_*
 dynamic: strict
 properties:
+  auth_resource_path:
+    type: keyword
   biotype:
     type: keyword
   canonical_transcript_id:
